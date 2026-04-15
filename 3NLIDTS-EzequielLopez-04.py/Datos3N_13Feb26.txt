@@ -1,0 +1,7 @@
+Nombre : Lucius
+Apellidos : Zogratis
+Edad : 39
+Telefono : 9672316492
+Estatura : 1.80
+Genero : Masculino
+
